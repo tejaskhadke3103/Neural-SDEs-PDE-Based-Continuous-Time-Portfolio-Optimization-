@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pinned dependencies (CPU-only PyTorch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy==1.26.4 scipy==1.12.0 pandas==2.2.1 matplotlib==3.8.3 pytest==8.0.2
+          pip install torch==2.2.1 --index-url https://download.pytorch.org/whl/cpu
+      - name: Run the test suite offline on the synthetic data set
+        env:
+          NSPH_OFFLINE: "1"
+          NSPH_DATA_SOURCE: synthetic
+          MPLBACKEND: Agg
+        run: pytest -v

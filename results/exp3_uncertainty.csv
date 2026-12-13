@@ -1,0 +1,3 @@
+,mean g(x0) calm,mean g(x0) Feb-Jun 2020,"corr(g, |next return|)"
+LDE-Net (alpha=1.5),0.122432,0.333129,0.424488
+SDE-Net (alpha=2),0.124349,0.337996,0.43

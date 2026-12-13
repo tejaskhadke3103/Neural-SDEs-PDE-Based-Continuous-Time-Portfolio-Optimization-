@@ -1,0 +1,15 @@
+model,embedding,moment,mse_near_theta,mse_within_3sd,fit_seconds,coefficient_cost,mc_standard_error_sq
+Vasicek,shifted,1,5.75429e-15,3.98222e-08,4.23219,5.26955e-15,
+Vasicek,shifted,2,1.95866e-08,0.00709734,4.12791,2.34924e-09,
+Vasicek,unshifted,1,5.40338e-11,1.80801e-10,4.52948,3.55545e-17,
+Vasicek,unshifted,2,9.14816e-07,0.00304119,4.20779,3.35619e-09,
+CIR,shifted,1,4.23028e-14,1.02571e-09,4.31066,2.7744e-15,
+CIR,shifted,2,9.41083e-09,0.00585992,4.22915,2.54792e-09,
+CIR,unshifted,1,9.72845e-12,1.26581e-08,4.36172,1.39166e-15,
+CIR,unshifted,2,4.96611e-07,0.00437931,4.13848,9.68298e-10,
+CKLS,shifted dual NN vs MC,1,1.42524e-05,0.00158937,,,2.3021e-06
+CKLS,backprop NN vs MC,1,1.50305e-05,4.23085e-05,,,2.3021e-06
+CKLS,dual ODE polynomial N=12 vs MC,1,1.42522e-05,0.00158937,,,2.3021e-06
+CKLS,shifted dual NN vs MC,2,5.04259e-05,0.00518692,,,2.75956e-06
+CKLS,backprop NN vs MC,2,5.23497e-06,1.55646e-05,,,2.75956e-06
+CKLS,dual ODE polynomial N=12 vs MC,2,5.02197e-05,0.00510027,,,2.75956e-06

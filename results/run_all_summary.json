@@ -1,0 +1,76 @@
+{
+  "data_source_override": null,
+  "versions": {
+    "python": "3.12.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "pandas": "2.2.1",
+    "torch": "2.2.1",
+    "matplotlib": "3.8.3"
+  },
+  "experiments": {
+    "exp1": {
+      "script": "exp1_rates_and_stability.py",
+      "status": "ok",
+      "seconds": 2.7,
+      "outputs": [
+        "exp1_calibration.csv",
+        "exp1_dns_factors.png",
+        "exp1_dns_fit.csv",
+        "exp1_feller_diagnostic.csv",
+        "exp1_feller_diagnostic.png",
+        "exp1_hull_white.csv",
+        "exp1_hull_white_theta.png",
+        "exp1_short_rate.png"
+      ]
+    },
+    "exp2": {
+      "script": "exp2_dual_shifted_origin.py",
+      "status": "ok",
+      "seconds": 64.6,
+      "outputs": [
+        "exp2_ckls_dual_vs_backprop.png",
+        "exp2_metrics.csv",
+        "exp2_ou_reproduction.png",
+        "exp2_radial_mse_affine.png",
+        "exp2_shifted_vs_unshifted_moments.png",
+        "exp2_wallclock.csv",
+        "exp2_wallclock.png"
+      ]
+    },
+    "exp3": {
+      "script": "exp3_ldenet_jumps.py",
+      "status": "ok",
+      "seconds": 44.3,
+      "outputs": [
+        "exp3_cao_wolf.png",
+        "exp3_chaos.csv",
+        "exp3_forecast_metrics.png",
+        "exp3_forecasts_uncertainty.png",
+        "exp3_metrics.csv",
+        "exp3_uncertainty.csv"
+      ]
+    },
+    "exp4": {
+      "script": "exp4_portfolio_hjb.py",
+      "status": "ok",
+      "seconds": 10.8,
+      "outputs": [
+        "exp4_backtest_metrics.csv",
+        "exp4_cfl_stability.png",
+        "exp4_ckls_decomposition.png",
+        "exp4_gamma_sweep.csv",
+        "exp4_hedging_decomposition.png",
+        "exp4_inputs.csv",
+        "exp4_realised_decomposition.png",
+        "exp4_relu_vs_tanh.png",
+        "exp4_uncertainty_cap.png",
+        "exp4_verification.csv",
+        "exp4_verification.png",
+        "exp4_wealth_drawdown.png",
+        "exp4_weights.png"
+      ]
+    }
+  }
+}

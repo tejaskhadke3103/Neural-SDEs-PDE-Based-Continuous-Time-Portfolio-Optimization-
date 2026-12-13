@@ -1,0 +1,51 @@
+case,gamma,solver,quantity,rel_L2,rel_Linf
+Vasicek unconstrained (Korn-Kraft),-2,Crank-Nicolson,g,2.78276e-09,8.69213e-09
+Vasicek unconstrained (Korn-Kraft),-2,Crank-Nicolson,psi,2.81193e-08,4.33317e-08
+Vasicek unconstrained (Korn-Kraft),-2,Crank-Nicolson,psi_r (hedging signal),9.42757e-08,1.52959e-07
+Vasicek unconstrained (Korn-Kraft),-2,PINN (tanh),g,7.38307e-05,0.000195698
+Vasicek unconstrained (Korn-Kraft),-2,PINN (tanh),psi,0.000693062,0.00081762
+Vasicek unconstrained (Korn-Kraft),-2,PINN (tanh),psi_r (hedging signal),0.0046964,0.00924639
+Vasicek unconstrained (Korn-Kraft),-0.5,Crank-Nicolson,g,3.02828e-10,9.67421e-10
+Vasicek unconstrained (Korn-Kraft),-0.5,Crank-Nicolson,psi,6.46391e-09,1.05776e-08
+Vasicek unconstrained (Korn-Kraft),-0.5,Crank-Nicolson,psi_r (hedging signal),3.77336e-08,4.92869e-08
+Vasicek unconstrained (Korn-Kraft),-0.5,PINN (tanh),g,2.11386e-05,4.93352e-05
+Vasicek unconstrained (Korn-Kraft),-0.5,PINN (tanh),psi,0.000442041,0.000507002
+Vasicek unconstrained (Korn-Kraft),-0.5,PINN (tanh),psi_r (hedging signal),0.00442569,0.00895141
+Vasicek unconstrained (Korn-Kraft),0,Crank-Nicolson,g,0,0
+Vasicek unconstrained (Korn-Kraft),0,Crank-Nicolson,psi,1.23202e-09,1.70477e-09
+Vasicek unconstrained (Korn-Kraft),0,Crank-Nicolson,psi_r (hedging signal),1.10636e-08,1.08623e-08
+Vasicek unconstrained (Korn-Kraft),0,PINN (tanh),g,0,0
+Vasicek unconstrained (Korn-Kraft),0,PINN (tanh),psi,0.000309029,0.00041105
+Vasicek unconstrained (Korn-Kraft),0,PINN (tanh),psi_r (hedging signal),0.00477196,0.0084455
+Vasicek unconstrained (Korn-Kraft),0.5,Crank-Nicolson,g,3.42984e-09,6.09712e-09
+Vasicek unconstrained (Korn-Kraft),0.5,Crank-Nicolson,psi,2.41621e-08,2.4827e-08
+Vasicek unconstrained (Korn-Kraft),0.5,Crank-Nicolson,psi_r (hedging signal),3.27436e-08,3.59936e-08
+Vasicek unconstrained (Korn-Kraft),0.5,PINN (tanh),g,2.87586e-05,8.0278e-05
+Vasicek unconstrained (Korn-Kraft),0.5,PINN (tanh),psi,0.00020747,0.000334927
+Vasicek unconstrained (Korn-Kraft),0.5,PINN (tanh),psi_r (hedging signal),0.00730556,0.0109565
+Vasicek unconstrained (Korn-Kraft),0.75,Crank-Nicolson,g,9.88898e-08,1.58095e-07
+Vasicek unconstrained (Korn-Kraft),0.75,Crank-Nicolson,psi,2.16182e-07,2.27819e-07
+Vasicek unconstrained (Korn-Kraft),0.75,Crank-Nicolson,psi_r (hedging signal),4.9663e-07,5.27872e-07
+Vasicek unconstrained (Korn-Kraft),0.75,PINN (tanh),g,6.65431e-05,0.000129024
+Vasicek unconstrained (Korn-Kraft),0.75,PINN (tanh),psi,0.00015347,0.000199166
+Vasicek unconstrained (Korn-Kraft),0.75,PINN (tanh),psi_r (hedging signal),0.0117574,0.0228149
+"Vasicek box [0,1.5]^2 (exact affine)",-2,Crank-Nicolson,g,1.81093e-09,5.7078e-09
+"Vasicek box [0,1.5]^2 (exact affine)",-2,Crank-Nicolson,psi,2.49441e-08,3.40582e-08
+"Vasicek box [0,1.5]^2 (exact affine)",-2,PINN (tanh),g,0.000235914,0.000492261
+"Vasicek box [0,1.5]^2 (exact affine)",-2,PINN (tanh),psi,0.00312164,0.00278512
+"CKLS box [0,1.5]^2 (fine FDM reference)",-2,"PINN (tanh, parametric cap/eta_S)",g,0.00413819,0.0302558
+"CKLS box [0,1.5]^2 (fine FDM reference)",-2,"PINN (tanh, parametric cap/eta_S)",psi,0.039949,0.141434
+"CKLS box [0,1.5]^2 (fine FDM reference), r >= 0.5%",-2,"PINN (tanh, parametric cap/eta_S)",psi,0.00818278,0.0334844
+"CKLS box [0,1.5]^2 (fine FDM reference)",-2,"PINN (tanh, parametric cap/eta_S)",policy (max abs error),0.0325375,0.0325375
+"CKLS box [0,0.9]^2 (fine FDM reference)",-2,"PINN (tanh, parametric cap/eta_S)",g,0.00267439,0.0183713
+"CKLS box [0,0.9]^2 (fine FDM reference)",-2,"PINN (tanh, parametric cap/eta_S)",psi,0.0304034,0.0966149
+"CKLS box [0,0.9]^2 (fine FDM reference), r >= 0.5%",-2,"PINN (tanh, parametric cap/eta_S)",psi,0.00962749,0.027962
+"CKLS box [0,0.9]^2 (fine FDM reference)",-2,"PINN (tanh, parametric cap/eta_S)",policy (max abs error),0.0183304,0.0183304
+"Dynamic Nelson-Siegel 3-D, box [0,1.5]^2 (affine semi-closed form)",-2,PINN (tanh),g,0.000110866,0.000332865
+"Dynamic Nelson-Siegel 3-D, box [0,1.5]^2 (affine semi-closed form)",-2,PINN (tanh),psi,0.00152304,0.00205928
+"CKLS box [0,1.5]^2: activation check",-2,PINN (tanh),g,0.00373909,0.0261607
+"CKLS box [0,1.5]^2: activation check",-2,PINN (tanh),psi,0.0360762,0.122022
+"CKLS box [0,1.5]^2: activation check",-2,PINN (tanh),RMS PDE residual,0.000615209,
+"CKLS box [0,1.5]^2: activation check",-2,PINN (relu),g,0.00457233,0.0300356
+"CKLS box [0,1.5]^2: activation check",-2,PINN (relu),psi,0.0443771,0.140389
+"CKLS box [0,1.5]^2: activation check",-2,PINN (relu),RMS PDE residual,0.0011906,

@@ -1,0 +1,7 @@
+model,kappa,theta,sigma,gamma_ckls,half_life_years,log_likelihood,note,se_kappa,se_theta,se_sigma,feller_ratio,se_alpha,se_beta,se_gamma,lambda_r
+Vasicek (unrestricted MLE),2.52e-08,65037.3,0.00744067,0,2.75058e+07,30158.4,"kappa on the boundary 0: unit root, theta not identified",0.0913138,2.35667e+11,7.57205e-05,,,,,
+"Vasicek (theta = mean, kappa >= 0.15)",0.15,0.0152156,0.00744657,0,4.62098,30156.1,,0.0914134,0.0113418,7.57805e-05,,,,,
+"CIR (theta = mean, kappa >= 0.15)",0.288094,0.0152156,0.0916247,0.5,2.40597,31431,,0.0416559,0,0.000938657,1.04431,,,,
+CKLS (unrestricted GMM),-0.0321973,-0.0356952,0.0139099,0.123099,inf,,explosive drift (beta > 0): unrestricted fit is not mean reverting,,,0.00323884,,0.00156223,0.0860861,0.0526738,
+"CKLS (Vasicek drift, GMM diffusion)",0.15,0.0152156,0.0139361,0.123394,4.62098,,,,,0.00323135,,,,0.0525546,
+Vasicek market price of risk lambda_r (5Y yield moment),,,,,,,,,,,,,,,-0.541952

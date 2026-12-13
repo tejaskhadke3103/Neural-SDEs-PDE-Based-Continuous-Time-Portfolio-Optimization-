@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local caches
+.mplconfig/
+.DS_Store
+.claude/
+
+# Raw market-data cache: rebuilt with `python -m src.data_loader --download`
+# (FRED and Yahoo Finance terms apply to the raw series, so they are not redistributed here).
+data/*.csv
+
+# Trained network weights (re-created by the experiments)
+results/models/

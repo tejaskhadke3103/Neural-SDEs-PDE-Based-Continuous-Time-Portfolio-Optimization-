@@ -1,0 +1,13 @@
+,value
+3M,8.18219
+1Y,12.2266
+2Y,7.50237
+5Y,13.9097
+10Y,9.94193
+30Y,12.55
+"corr(L, 10Y)",0.891751
+"corr(S, 3M-10Y)",0.996371
+"corr(C, curvature proxy)",0.974338
+OU K eigenvalue 1 (real part),0.297153
+OU K eigenvalue 2 (real part),0.297153
+OU K eigenvalue 3 (real part),1.96688

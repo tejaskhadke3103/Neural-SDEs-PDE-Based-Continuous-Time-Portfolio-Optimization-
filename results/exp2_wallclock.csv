@@ -1,0 +1,5 @@
+,seconds
+"dual ODE + Taylor fit (m=1,2)",2.89773
+"Monte Carlo reference (19 r0 x 100,000 paths)",6.5713
+"backprop data (100,000 single-path samples)",0.247646
+"backprop training (m=1,2; 3000 Adam epochs)",13.6016

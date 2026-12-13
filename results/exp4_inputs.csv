@@ -1,0 +1,25 @@
+,value
+Vasicek kappa,0.15
+Vasicek theta,0.0123576
+Vasicek sigma,0.00845874
+CKLS sigma,0.0181546
+CKLS gamma,0.140118
+lambda_r (5Y yield moment),-0.672968
+model duration B(tau_B = 5y),3.51756
+one-factor bond volatility B(5) sigma,0.0297541
+"effective duration B_eff (Vasicek, realised-vol matched)",5.60398
+effective duration B_eff (CKLS),5.61353
+effective lambda_r (Vasicek),-0.422414
+effective lambda_r (CKLS),-0.421696
+bond premium eta_B (model),0.0200235
+"bond volatility (model, calibrated)",0.0474027
+realised bond excess return,0.0182635
+realised bond volatility,0.0474027
+equity premium eta_S,0.0592074
+equity volatility sigma_S,0.19613
+"rho = -corr(bond, equity)",0.393197
+evaluation gamma,-2
+leverage cap pibar,1.5
+drift shrinkage weight,0.25
+cost (bp per unit turnover),5
+rebalance (days),5
